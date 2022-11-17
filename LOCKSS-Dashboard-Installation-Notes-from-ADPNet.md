@@ -14,8 +14,11 @@ Setup Issues
 Do these steps before following the instructions provided on GitHub when installing on an Ubuntu system.
 
 First, the Ubuntu repos contain docker-compose 1.25. The Dashboard requires 1.27 or later, so this must be installed manually:
-sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+
+`sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`
+
 `sudo chmod +x /usr/local/bin/docker-compose`
+
 `docker-compose --version`
 
 Next, the default port for Postgresql much be changed from 5432 by editing the file /etc/postgresql/12/main/postgresql.conf
@@ -46,5 +49,6 @@ Check the box "View Debug Info" and click Add User.
 
 
 Once the firewall rules are set and we have the password we can add the box to the dashboard.
-Sources
+
+## Sources
 [https://github.com/Cross-PLN-Technical-Working-Group/safepln-lockssdashboard/blob/main/README.md](https://github.com/Cross-PLN-Technical-Working-Group/safepln-lockssdashboard/blob/main/README.md)
