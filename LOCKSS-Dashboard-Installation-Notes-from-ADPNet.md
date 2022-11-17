@@ -7,7 +7,7 @@ Introduction
 The LOCKSS Dashboard is an application developed by Anthony Leroy with the SAFE LOCKSS group based in Belgium. It allows for quick and easy graphical views of the LOCKSS network, including storage usage by member organization, number of AUs, and more.
 
 This page will be used to document specific nuances with the setup as well as the steps that partner organizations must follow in order to be added to the dashboard.
-Setup Issues
+
 
 ## Setup Issues
 
